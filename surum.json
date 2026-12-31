@@ -1,0 +1,8 @@
+{
+    "versionCode":  42,
+    "surum":  "3.10.1",
+    "notlar":  "Guvenlik: otomatik Google yedegi kapatildi, guncelleme bilgisi denetimi, kilit bekleme duzeltmesi.",
+    "apk":  "AlacakVerecek.apk",
+    "zorunlu":  true,
+    "tarih":  "2026-12-31 21:10"
+}
